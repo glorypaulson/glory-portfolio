@@ -9,6 +9,7 @@ const contactInfo = [
     { icon: MapPin, label: "Location", value: "Banglore, India", href: "#" },
 ];
 
+
 const socials = [
     { icon: Github, label: "GitHub", href: "https://github.com/glorypaulson", color: "hover:bg-slate-700" },
     { icon: Linkedin, label: "LinkedIn", href: "https://linkedin.com/in/glorypaulson", color: "hover:bg-blue-700" },
