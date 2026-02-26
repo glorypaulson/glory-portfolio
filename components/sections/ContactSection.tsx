@@ -16,6 +16,7 @@ const socials = [
     { icon: Twitter, label: "Twitter", href: "https://twitter.com/glorypaulson", color: "hover:bg-sky-600" },
 ];
 
+
 export default function ContactSection() {
     const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
     const [status, setStatus] = useState<"idle" | "sent">("idle");
