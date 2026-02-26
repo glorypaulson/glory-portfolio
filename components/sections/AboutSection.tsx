@@ -9,7 +9,6 @@ const highlights = [
     { icon: Users, label: "Team Player", desc: "Collaborative, communicative, and adaptable." },
 ];
 
-
 export default function AboutSection() {
     return (
         <section id="about" className="py-28 relative overflow-hidden">
